@@ -1,0 +1,43 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+.env
+
+# Build & packaging
+build/
+dist/
+*.egg-info/
+
+# Data artifacts
+*.db
+*.db-journal
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# Node / Next.js
+platform/nextjs-frontend/node_modules
+**/.git-standalone
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Caches
+.cache/
+.pytest_cache/
+**/.ipynb_checkpoints
+
+# Logs
+*.log
